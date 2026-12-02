@@ -1,0 +1,61 @@
+trace,mean_uW,policy,runs,correct,median_time_s
+solar,30,no checkpoint,5,0,
+solar,30,periodic k=4,5,5,34.714
+solar,30,periodic k=16,5,5,34.713
+solar,30,just-in-time,5,5,34.309
+solar,30,task-atomic,5,5,33.989
+solar,50,no checkpoint,5,0,
+solar,50,periodic k=4,5,5,21.146
+solar,50,periodic k=16,5,5,21.186
+solar,50,just-in-time,5,5,16.866
+solar,50,task-atomic,5,5,15.968
+solar,100,no checkpoint,5,0,
+solar,100,periodic k=4,5,3,13.723
+solar,100,periodic k=16,5,5,10.417
+solar,100,just-in-time,5,5,8.56
+solar,100,task-atomic,5,5,8.708
+solar,200,no checkpoint,5,0,
+solar,200,periodic k=4,5,4,5.184
+solar,200,periodic k=16,5,4,4.831
+solar,200,just-in-time,5,5,4.986
+solar,200,task-atomic,5,5,5.001
+solar,400,no checkpoint,5,5,2.089
+solar,400,periodic k=4,5,4,2.557
+solar,400,periodic k=16,5,3,3.07
+solar,400,just-in-time,5,5,2.325
+solar,400,task-atomic,5,5,2.089
+solar,800,no checkpoint,5,5,1.562
+solar,800,periodic k=4,5,4,1.602
+solar,800,periodic k=16,5,5,1.558
+solar,800,just-in-time,5,5,1.525
+solar,800,task-atomic,5,5,1.535
+rf,30,no checkpoint,5,0,
+rf,30,periodic k=4,5,5,38.741
+rf,30,periodic k=16,5,3,38.664
+rf,30,just-in-time,5,5,37.824
+rf,30,task-atomic,5,5,38.64
+rf,50,no checkpoint,5,0,
+rf,50,periodic k=4,5,5,21.928
+rf,50,periodic k=16,5,4,21.964
+rf,50,just-in-time,5,5,21.232
+rf,50,task-atomic,5,5,21.897
+rf,100,no checkpoint,5,0,
+rf,100,periodic k=4,5,4,11.833
+rf,100,periodic k=16,5,5,8.322
+rf,100,just-in-time,5,5,8.284
+rf,100,task-atomic,5,5,8.296
+rf,200,no checkpoint,5,5,17.297
+rf,200,periodic k=4,5,5,5.199
+rf,200,periodic k=16,5,2,5.033
+rf,200,just-in-time,5,5,3.678
+rf,200,task-atomic,5,5,3.695
+rf,400,no checkpoint,5,5,2.027
+rf,400,periodic k=4,5,5,1.803
+rf,400,periodic k=16,5,5,1.793
+rf,400,just-in-time,5,5,1.79
+rf,400,task-atomic,5,5,1.791
+rf,800,no checkpoint,5,5,1.074
+rf,800,periodic k=4,5,5,1.398
+rf,800,periodic k=16,5,3,0.831
+rf,800,just-in-time,5,5,1.074
+rf,800,task-atomic,5,5,1.074

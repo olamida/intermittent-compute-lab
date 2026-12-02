@@ -1,0 +1,651 @@
+trace,policy,C_uF,seed,completed,correct,time_s,boots,torn
+solar,no checkpoint,10.0,0,0,0,119.939,479,0
+solar,no checkpoint,10.0,1,0,0,119.51,484,0
+solar,no checkpoint,10.0,2,0,0,120.0,483,0
+solar,no checkpoint,10.0,3,0,0,119.993,481,0
+solar,no checkpoint,10.0,4,0,0,119.828,482,0
+solar,periodic k=4,10.0,0,1,1,6.126,24,0
+solar,periodic k=4,10.0,1,1,1,7.662,25,1
+solar,periodic k=4,10.0,2,1,1,6.864,25,4
+solar,periodic k=4,10.0,3,1,1,7.827,24,4
+solar,periodic k=4,10.0,4,1,0,5.696,25,2
+solar,periodic k=16,10.0,0,0,0,119.939,479,0
+solar,periodic k=16,10.0,1,0,0,119.51,484,0
+solar,periodic k=16,10.0,2,0,0,120.0,483,0
+solar,periodic k=16,10.0,3,0,0,119.993,481,0
+solar,periodic k=16,10.0,4,0,0,119.828,482,0
+solar,just-in-time,10.0,0,1,1,5.121,25,0
+solar,just-in-time,10.0,1,1,1,5.627,26,0
+solar,just-in-time,10.0,2,1,1,4.739,25,0
+solar,just-in-time,10.0,3,1,1,6.201,25,0
+solar,just-in-time,10.0,4,1,1,4.594,25,0
+solar,task-atomic,10.0,0,1,1,6.114,24,0
+solar,task-atomic,10.0,1,1,1,7.489,24,0
+solar,task-atomic,10.0,2,1,1,6.424,24,0
+solar,task-atomic,10.0,3,1,1,7.825,24,0
+solar,task-atomic,10.0,4,1,1,5.526,24,0
+solar,no checkpoint,14.68,0,0,0,119.864,319,0
+solar,no checkpoint,14.68,1,0,0,119.595,323,0
+solar,no checkpoint,14.68,2,0,0,119.989,322,0
+solar,no checkpoint,14.68,3,0,0,119.979,322,0
+solar,no checkpoint,14.68,4,0,0,119.986,324,0
+solar,periodic k=4,14.68,0,1,1,6.386,18,0
+solar,periodic k=4,14.68,1,1,1,7.711,18,1
+solar,periodic k=4,14.68,2,1,1,7.487,19,1
+solar,periodic k=4,14.68,3,1,1,8.355,19,1
+solar,periodic k=4,14.68,4,1,1,5.834,18,1
+solar,periodic k=16,14.68,0,1,0,5.825,15,0
+solar,periodic k=16,14.68,1,1,0,7.419,16,1
+solar,periodic k=16,14.68,2,1,0,6.189,15,0
+solar,periodic k=16,14.68,3,1,0,7.505,15,0
+solar,periodic k=16,14.68,4,1,0,5.485,16,0
+solar,just-in-time,14.68,0,1,1,5.078,16,0
+solar,just-in-time,14.68,1,1,1,5.57,16,0
+solar,just-in-time,14.68,2,1,1,4.74,17,0
+solar,just-in-time,14.68,3,1,1,6.155,16,0
+solar,just-in-time,14.68,4,1,1,4.549,16,0
+solar,task-atomic,14.68,0,1,1,5.339,13,0
+solar,task-atomic,14.68,1,1,1,5.646,12,0
+solar,task-atomic,14.68,2,1,1,5.733,13,0
+solar,task-atomic,14.68,3,1,1,7.484,15,0
+solar,task-atomic,14.68,4,1,1,4.965,14,0
+solar,no checkpoint,21.54,0,0,0,119.766,221,0
+solar,no checkpoint,21.54,1,0,0,119.576,224,0
+solar,no checkpoint,21.54,2,0,0,119.454,224,0
+solar,no checkpoint,21.54,3,0,0,119.731,222,0
+solar,no checkpoint,21.54,4,0,0,119.77,224,0
+solar,periodic k=4,21.54,0,1,1,6.309,12,0
+solar,periodic k=4,21.54,1,1,1,7.684,12,0
+solar,periodic k=4,21.54,2,1,1,7.001,12,0
+solar,periodic k=4,21.54,3,1,1,8.013,12,0
+solar,periodic k=4,21.54,4,1,1,5.847,12,0
+solar,periodic k=16,21.54,0,1,0,6.365,12,5
+solar,periodic k=16,21.54,1,1,0,8.335,13,6
+solar,periodic k=16,21.54,2,1,0,7.659,13,5
+solar,periodic k=16,21.54,3,1,0,8.37,13,4
+solar,periodic k=16,21.54,4,1,0,6.455,13,7
+solar,just-in-time,21.54,0,1,1,5.142,10,0
+solar,just-in-time,21.54,1,1,1,5.637,10,0
+solar,just-in-time,21.54,2,1,1,4.626,10,0
+solar,just-in-time,21.54,3,1,1,6.171,10,0
+solar,just-in-time,21.54,4,1,1,4.615,10,0
+solar,task-atomic,21.54,0,1,1,5.138,8,0
+solar,task-atomic,21.54,1,1,1,6.134,9,0
+solar,task-atomic,21.54,2,1,1,5.782,9,0
+solar,task-atomic,21.54,3,1,1,6.552,9,0
+solar,task-atomic,21.54,4,1,1,4.836,9,0
+solar,no checkpoint,31.62,0,0,0,119.681,153,0
+solar,no checkpoint,31.62,1,0,0,119.661,156,0
+solar,no checkpoint,31.62,2,0,0,119.382,155,0
+solar,no checkpoint,31.62,3,0,0,120.004,155,0
+solar,no checkpoint,31.62,4,0,0,120.01,155,0
+solar,periodic k=4,31.62,0,1,1,6.206,8,0
+solar,periodic k=4,31.62,1,1,1,7.484,8,1
+solar,periodic k=4,31.62,2,1,1,6.854,8,0
+solar,periodic k=4,31.62,3,1,1,7.976,8,0
+solar,periodic k=4,31.62,4,1,1,5.622,8,0
+solar,periodic k=16,31.62,0,1,0,5.829,7,1
+solar,periodic k=16,31.62,1,1,0,7.513,8,1
+solar,periodic k=16,31.62,2,1,0,6.074,7,0
+solar,periodic k=16,31.62,3,1,0,7.551,7,1
+solar,periodic k=16,31.62,4,1,0,5.204,7,1
+solar,just-in-time,31.62,0,1,1,5.078,6,0
+solar,just-in-time,31.62,1,1,1,6.144,7,0
+solar,just-in-time,31.62,2,1,1,4.643,6,0
+solar,just-in-time,31.62,3,1,1,6.349,7,0
+solar,just-in-time,31.62,4,1,1,4.547,6,0
+solar,task-atomic,31.62,0,1,1,5.378,6,0
+solar,task-atomic,31.62,1,1,1,6.779,7,0
+solar,task-atomic,31.62,2,1,1,6.036,7,0
+solar,task-atomic,31.62,3,1,1,7.553,7,0
+solar,task-atomic,31.62,4,1,1,5.165,7,0
+solar,no checkpoint,46.42,0,0,0,119.995,107,0
+solar,no checkpoint,46.42,1,0,0,119.974,108,0
+solar,no checkpoint,46.42,2,0,0,119.397,107,0
+solar,no checkpoint,46.42,3,0,0,119.927,107,0
+solar,no checkpoint,46.42,4,0,0,119.53,106,0
+solar,periodic k=4,46.42,0,1,1,5.957,5,0
+solar,periodic k=4,46.42,1,1,1,7.362,5,0
+solar,periodic k=4,46.42,2,1,1,6.281,5,0
+solar,periodic k=4,46.42,3,1,1,7.681,5,0
+solar,periodic k=4,46.42,4,1,1,5.317,5,0
+solar,periodic k=16,46.42,0,1,0,5.953,5,1
+solar,periodic k=16,46.42,1,1,0,7.338,5,1
+solar,periodic k=16,46.42,2,1,1,6.181,5,0
+solar,periodic k=16,46.42,3,1,1,7.628,5,0
+solar,periodic k=16,46.42,4,1,1,5.321,5,0
+solar,just-in-time,46.42,0,1,1,5.174,4,0
+solar,just-in-time,46.42,1,1,1,6.363,5,0
+solar,just-in-time,46.42,2,1,1,4.74,4,0
+solar,just-in-time,46.42,3,1,1,6.869,5,0
+solar,just-in-time,46.42,4,1,1,5.083,5,0
+solar,task-atomic,46.42,0,1,1,5.946,5,0
+solar,task-atomic,46.42,1,1,1,7.29,5,0
+solar,task-atomic,46.42,2,1,1,6.181,5,0
+solar,task-atomic,46.42,3,1,1,7.639,5,0
+solar,task-atomic,46.42,4,1,1,5.328,5,0
+solar,no checkpoint,68.13,0,0,0,119.9,72,0
+solar,no checkpoint,68.13,1,0,0,119.736,75,0
+solar,no checkpoint,68.13,2,0,0,118.53,73,0
+solar,no checkpoint,68.13,3,0,0,120.007,72,0
+solar,no checkpoint,68.13,4,0,0,119.537,72,0
+solar,periodic k=4,68.13,0,1,0,6.628,4,3
+solar,periodic k=4,68.13,1,1,1,8.054,4,0
+solar,periodic k=4,68.13,2,1,0,7.483,4,1
+solar,periodic k=4,68.13,3,1,1,8.282,4,0
+solar,periodic k=4,68.13,4,1,1,6.136,4,1
+solar,periodic k=16,68.13,0,1,0,5.826,3,2
+solar,periodic k=16,68.13,1,1,0,8.134,4,0
+solar,periodic k=16,68.13,2,1,0,6.223,3,0
+solar,periodic k=16,68.13,3,1,0,8.243,4,1
+solar,periodic k=16,68.13,4,1,0,5.274,3,0
+solar,just-in-time,68.13,0,1,1,5.66,3,0
+solar,just-in-time,68.13,1,1,1,6.426,3,0
+solar,just-in-time,68.13,2,1,1,5.947,3,0
+solar,just-in-time,68.13,3,1,1,6.764,3,0
+solar,just-in-time,68.13,4,1,1,5.145,3,0
+solar,task-atomic,68.13,0,1,1,5.772,3,0
+solar,task-atomic,68.13,1,1,1,6.827,3,0
+solar,task-atomic,68.13,2,1,1,6.17,3,0
+solar,task-atomic,68.13,3,1,1,6.796,3,0
+solar,task-atomic,68.13,4,1,1,5.199,3,0
+solar,no checkpoint,100.0,0,0,0,118.818,50,0
+solar,no checkpoint,100.0,1,0,0,117.217,49,0
+solar,no checkpoint,100.0,2,0,0,118.642,50,0
+solar,no checkpoint,100.0,3,0,0,118.626,49,0
+solar,no checkpoint,100.0,4,0,0,119.451,50,0
+solar,periodic k=4,100.0,0,1,1,7.379,3,0
+solar,periodic k=4,100.0,1,1,1,10.951,3,0
+solar,periodic k=4,100.0,2,1,1,8.525,3,1
+solar,periodic k=4,100.0,3,1,1,10.25,3,1
+solar,periodic k=4,100.0,4,1,1,6.805,3,0
+solar,periodic k=16,100.0,0,1,1,5.936,2,1
+solar,periodic k=16,100.0,1,1,1,6.528,2,0
+solar,periodic k=16,100.0,2,1,1,6.221,2,0
+solar,periodic k=16,100.0,3,1,1,7.772,2,0
+solar,periodic k=16,100.0,4,1,1,5.325,2,1
+solar,just-in-time,100.0,0,1,1,5.847,2,0
+solar,just-in-time,100.0,1,1,1,6.494,2,0
+solar,just-in-time,100.0,2,1,1,6.171,2,0
+solar,just-in-time,100.0,3,1,1,7.702,2,0
+solar,just-in-time,100.0,4,1,1,5.248,2,0
+solar,task-atomic,100.0,0,1,1,5.924,2,0
+solar,task-atomic,100.0,1,1,1,6.531,2,0
+solar,task-atomic,100.0,2,1,1,6.196,2,0
+solar,task-atomic,100.0,3,1,1,7.747,2,0
+solar,task-atomic,100.0,4,1,1,5.323,2,0
+solar,no checkpoint,146.78,0,0,0,119.445,34,0
+solar,no checkpoint,146.78,1,0,0,117.603,34,0
+solar,no checkpoint,146.78,2,0,0,119.756,35,0
+solar,no checkpoint,146.78,3,0,0,118.651,34,0
+solar,no checkpoint,146.78,4,0,0,119.167,34,0
+solar,periodic k=4,146.78,0,1,1,7.61,2,0
+solar,periodic k=4,146.78,1,1,1,11.853,2,1
+solar,periodic k=4,146.78,2,1,1,8.528,2,0
+solar,periodic k=4,146.78,3,1,1,10.34,2,0
+solar,periodic k=4,146.78,4,1,1,7.166,2,1
+solar,periodic k=16,146.78,0,1,1,7.611,2,0
+solar,periodic k=16,146.78,1,1,0,11.815,2,0
+solar,periodic k=16,146.78,2,1,1,8.463,2,0
+solar,periodic k=16,146.78,3,1,0,10.357,2,1
+solar,periodic k=16,146.78,4,1,1,7.342,2,0
+solar,just-in-time,146.78,0,1,1,7.526,2,0
+solar,just-in-time,146.78,1,1,1,11.733,2,0
+solar,just-in-time,146.78,2,1,1,8.385,2,0
+solar,just-in-time,146.78,3,1,1,10.288,2,0
+solar,just-in-time,146.78,4,1,1,7.108,2,0
+solar,task-atomic,146.78,0,1,1,7.598,2,0
+solar,task-atomic,146.78,1,1,1,11.781,2,0
+solar,task-atomic,146.78,2,1,1,8.454,2,0
+solar,task-atomic,146.78,3,1,1,10.334,2,0
+solar,task-atomic,146.78,4,1,1,7.724,2,0
+solar,no checkpoint,215.44,0,1,1,6.906,1,0
+solar,no checkpoint,215.44,1,1,1,8.341,1,0
+solar,no checkpoint,215.44,2,1,1,7.671,1,0
+solar,no checkpoint,215.44,3,1,1,8.785,1,0
+solar,no checkpoint,215.44,4,1,1,6.396,1,0
+solar,periodic k=4,215.44,0,1,1,10.291,2,0
+solar,periodic k=4,215.44,1,1,1,14.555,2,0
+solar,periodic k=4,215.44,2,1,1,11.49,2,0
+solar,periodic k=4,215.44,3,1,1,13.833,2,1
+solar,periodic k=4,215.44,4,1,1,10.324,2,0
+solar,periodic k=16,215.44,0,1,1,6.909,1,0
+solar,periodic k=16,215.44,1,1,1,8.344,1,0
+solar,periodic k=16,215.44,2,1,1,7.674,1,0
+solar,periodic k=16,215.44,3,1,1,8.788,1,0
+solar,periodic k=16,215.44,4,1,1,6.399,1,0
+solar,just-in-time,215.44,0,1,1,6.906,1,0
+solar,just-in-time,215.44,1,1,1,8.341,1,0
+solar,just-in-time,215.44,2,1,1,7.671,1,0
+solar,just-in-time,215.44,3,1,1,8.785,1,0
+solar,just-in-time,215.44,4,1,1,6.396,1,0
+solar,task-atomic,215.44,0,1,1,6.906,1,0
+solar,task-atomic,215.44,1,1,1,8.341,1,0
+solar,task-atomic,215.44,2,1,1,7.671,1,0
+solar,task-atomic,215.44,3,1,1,8.786,1,0
+solar,task-atomic,215.44,4,1,1,6.396,1,0
+solar,no checkpoint,316.23,0,1,1,9.478,1,0
+solar,no checkpoint,316.23,1,1,1,13.517,1,0
+solar,no checkpoint,316.23,2,1,1,10.569,1,0
+solar,no checkpoint,316.23,3,1,1,12.221,1,0
+solar,no checkpoint,316.23,4,1,1,9.263,1,0
+solar,periodic k=4,316.23,0,1,1,9.49,1,0
+solar,periodic k=4,316.23,1,1,1,13.529,1,0
+solar,periodic k=4,316.23,2,1,1,10.581,1,0
+solar,periodic k=4,316.23,3,1,1,12.233,1,0
+solar,periodic k=4,316.23,4,1,1,9.275,1,0
+solar,periodic k=16,316.23,0,1,1,9.481,1,0
+solar,periodic k=16,316.23,1,1,1,13.52,1,0
+solar,periodic k=16,316.23,2,1,1,10.572,1,0
+solar,periodic k=16,316.23,3,1,1,12.224,1,0
+solar,periodic k=16,316.23,4,1,1,9.266,1,0
+solar,just-in-time,316.23,0,1,1,9.478,1,0
+solar,just-in-time,316.23,1,1,1,13.517,1,0
+solar,just-in-time,316.23,2,1,1,10.569,1,0
+solar,just-in-time,316.23,3,1,1,12.221,1,0
+solar,just-in-time,316.23,4,1,1,9.263,1,0
+solar,task-atomic,316.23,0,1,1,9.478,1,0
+solar,task-atomic,316.23,1,1,1,13.517,1,0
+solar,task-atomic,316.23,2,1,1,10.569,1,0
+solar,task-atomic,316.23,3,1,1,12.221,1,0
+solar,task-atomic,316.23,4,1,1,9.263,1,0
+solar,no checkpoint,464.16,0,1,1,13.831,1,0
+solar,no checkpoint,464.16,1,1,1,17.317,1,0
+solar,no checkpoint,464.16,2,1,1,14.65,1,0
+solar,no checkpoint,464.16,3,1,1,16.258,1,0
+solar,no checkpoint,464.16,4,1,1,14.907,1,0
+solar,periodic k=4,464.16,0,1,1,13.844,1,0
+solar,periodic k=4,464.16,1,1,1,17.33,1,0
+solar,periodic k=4,464.16,2,1,1,14.662,1,0
+solar,periodic k=4,464.16,3,1,1,16.27,1,0
+solar,periodic k=4,464.16,4,1,1,14.919,1,0
+solar,periodic k=16,464.16,0,1,1,13.834,1,0
+solar,periodic k=16,464.16,1,1,1,17.32,1,0
+solar,periodic k=16,464.16,2,1,1,14.653,1,0
+solar,periodic k=16,464.16,3,1,1,16.261,1,0
+solar,periodic k=16,464.16,4,1,1,14.91,1,0
+solar,just-in-time,464.16,0,1,1,13.831,1,0
+solar,just-in-time,464.16,1,1,1,17.317,1,0
+solar,just-in-time,464.16,2,1,1,14.65,1,0
+solar,just-in-time,464.16,3,1,1,16.258,1,0
+solar,just-in-time,464.16,4,1,1,14.907,1,0
+solar,task-atomic,464.16,0,1,1,13.832,1,0
+solar,task-atomic,464.16,1,1,1,17.318,1,0
+solar,task-atomic,464.16,2,1,1,14.65,1,0
+solar,task-atomic,464.16,3,1,1,16.258,1,0
+solar,task-atomic,464.16,4,1,1,14.908,1,0
+solar,no checkpoint,681.29,0,1,1,19.262,1,0
+solar,no checkpoint,681.29,1,1,1,24.023,1,0
+solar,no checkpoint,681.29,2,1,1,22.117,1,0
+solar,no checkpoint,681.29,3,1,1,21.194,1,0
+solar,no checkpoint,681.29,4,1,1,20.301,1,0
+solar,periodic k=4,681.29,0,1,1,19.274,1,0
+solar,periodic k=4,681.29,1,1,1,24.036,1,0
+solar,periodic k=4,681.29,2,1,1,22.129,1,0
+solar,periodic k=4,681.29,3,1,1,21.206,1,0
+solar,periodic k=4,681.29,4,1,1,20.314,1,0
+solar,periodic k=16,681.29,0,1,1,19.265,1,0
+solar,periodic k=16,681.29,1,1,1,24.026,1,0
+solar,periodic k=16,681.29,2,1,1,22.12,1,0
+solar,periodic k=16,681.29,3,1,1,21.197,1,0
+solar,periodic k=16,681.29,4,1,1,20.304,1,0
+solar,just-in-time,681.29,0,1,1,19.262,1,0
+solar,just-in-time,681.29,1,1,1,24.023,1,0
+solar,just-in-time,681.29,2,1,1,22.117,1,0
+solar,just-in-time,681.29,3,1,1,21.194,1,0
+solar,just-in-time,681.29,4,1,1,20.301,1,0
+solar,task-atomic,681.29,0,1,1,19.262,1,0
+solar,task-atomic,681.29,1,1,1,24.024,1,0
+solar,task-atomic,681.29,2,1,1,22.117,1,0
+solar,task-atomic,681.29,3,1,1,21.194,1,0
+solar,task-atomic,681.29,4,1,1,20.302,1,0
+solar,no checkpoint,1000.0,0,1,1,29.372,1,0
+solar,no checkpoint,1000.0,1,1,1,32.267,1,0
+solar,no checkpoint,1000.0,2,1,1,30.557,1,0
+solar,no checkpoint,1000.0,3,1,1,30.078,1,0
+solar,no checkpoint,1000.0,4,1,1,29.529,1,0
+solar,periodic k=4,1000.0,0,1,1,29.384,1,0
+solar,periodic k=4,1000.0,1,1,1,32.279,1,0
+solar,periodic k=4,1000.0,2,1,1,30.569,1,0
+solar,periodic k=4,1000.0,3,1,1,30.09,1,0
+solar,periodic k=4,1000.0,4,1,1,29.542,1,0
+solar,periodic k=16,1000.0,0,1,1,29.375,1,0
+solar,periodic k=16,1000.0,1,1,1,32.27,1,0
+solar,periodic k=16,1000.0,2,1,1,30.56,1,0
+solar,periodic k=16,1000.0,3,1,1,30.081,1,0
+solar,periodic k=16,1000.0,4,1,1,29.532,1,0
+solar,just-in-time,1000.0,0,1,1,29.372,1,0
+solar,just-in-time,1000.0,1,1,1,32.267,1,0
+solar,just-in-time,1000.0,2,1,1,30.557,1,0
+solar,just-in-time,1000.0,3,1,1,30.078,1,0
+solar,just-in-time,1000.0,4,1,1,29.529,1,0
+solar,task-atomic,1000.0,0,1,1,29.372,1,0
+solar,task-atomic,1000.0,1,1,1,32.267,1,0
+solar,task-atomic,1000.0,2,1,1,30.557,1,0
+solar,task-atomic,1000.0,3,1,1,30.078,1,0
+solar,task-atomic,1000.0,4,1,1,29.53,1,0
+rf,no checkpoint,10.0,0,0,0,120.009,260,0
+rf,no checkpoint,10.0,1,0,0,119.798,266,0
+rf,no checkpoint,10.0,2,0,0,119.462,267,0
+rf,no checkpoint,10.0,3,0,0,120.011,264,0
+rf,no checkpoint,10.0,4,0,0,119.551,252,0
+rf,periodic k=4,10.0,0,1,1,6.502,12,4
+rf,periodic k=4,10.0,1,1,1,3.829,12,1
+rf,periodic k=4,10.0,2,1,0,6.27,16,6
+rf,periodic k=4,10.0,3,1,0,3.776,11,4
+rf,periodic k=4,10.0,4,1,0,6.625,14,5
+rf,periodic k=16,10.0,0,1,0,6.838,13,0
+rf,periodic k=16,10.0,1,1,0,3.904,12,1
+rf,periodic k=16,10.0,2,1,0,6.278,15,1
+rf,periodic k=16,10.0,3,1,0,2.882,10,0
+rf,periodic k=16,10.0,4,1,0,6.588,13,0
+rf,just-in-time,10.0,0,1,1,5.662,12,0
+rf,just-in-time,10.0,1,1,1,2.99,9,0
+rf,just-in-time,10.0,2,1,1,3.758,11,0
+rf,just-in-time,10.0,3,1,1,2.594,9,0
+rf,just-in-time,10.0,4,1,1,5.373,13,0
+rf,task-atomic,10.0,0,1,1,6.312,11,0
+rf,task-atomic,10.0,1,1,1,3.738,11,0
+rf,task-atomic,10.0,2,1,1,3.792,10,0
+rf,task-atomic,10.0,3,1,1,2.822,10,0
+rf,task-atomic,10.0,4,1,1,6.538,13,0
+rf,no checkpoint,14.68,0,0,0,119.927,210,0
+rf,no checkpoint,14.68,1,0,0,119.808,213,0
+rf,no checkpoint,14.68,2,0,0,119.497,210,0
+rf,no checkpoint,14.68,3,0,0,120.006,216,0
+rf,no checkpoint,14.68,4,0,0,119.591,208,0
+rf,periodic k=4,14.68,0,1,1,6.854,11,0
+rf,periodic k=4,14.68,1,1,1,3.865,11,1
+rf,periodic k=4,14.68,2,1,1,6.288,13,5
+rf,periodic k=4,14.68,3,1,0,3.771,9,2
+rf,periodic k=4,14.68,4,1,1,6.581,9,0
+rf,periodic k=16,14.68,0,1,0,6.333,9,0
+rf,periodic k=16,14.68,1,1,0,3.824,10,1
+rf,periodic k=16,14.68,2,1,0,5.22,12,1
+rf,periodic k=16,14.68,3,1,0,3.76,9,1
+rf,periodic k=16,14.68,4,1,0,6.605,9,1
+rf,just-in-time,14.68,0,1,1,5.668,9,0
+rf,just-in-time,14.68,1,1,1,2.996,9,0
+rf,just-in-time,14.68,2,1,1,3.476,7,0
+rf,just-in-time,14.68,3,1,1,2.77,8,0
+rf,just-in-time,14.68,4,1,1,5.361,8,0
+rf,task-atomic,14.68,0,1,1,6.298,9,0
+rf,task-atomic,14.68,1,1,1,3.748,10,0
+rf,task-atomic,14.68,2,1,1,3.801,8,0
+rf,task-atomic,14.68,3,1,1,2.848,8,0
+rf,task-atomic,14.68,4,1,1,6.294,8,0
+rf,no checkpoint,21.54,0,0,0,119.011,159,0
+rf,no checkpoint,21.54,1,0,0,119.9,160,0
+rf,no checkpoint,21.54,2,0,0,119.511,171,0
+rf,no checkpoint,21.54,3,0,0,120.009,166,0
+rf,no checkpoint,21.54,4,0,0,119.816,159,0
+rf,periodic k=4,21.54,0,1,1,6.836,8,0
+rf,periodic k=4,21.54,1,1,1,3.835,8,0
+rf,periodic k=4,21.54,2,1,1,5.227,8,1
+rf,periodic k=4,21.54,3,1,1,3.775,8,1
+rf,periodic k=4,21.54,4,1,1,6.587,9,1
+rf,periodic k=16,21.54,0,1,0,6.314,7,0
+rf,periodic k=16,21.54,1,1,0,3.809,7,0
+rf,periodic k=16,21.54,2,1,0,4.517,7,1
+rf,periodic k=16,21.54,3,1,1,2.874,6,0
+rf,periodic k=16,21.54,4,1,0,6.612,9,2
+rf,just-in-time,21.54,0,1,1,5.668,7,0
+rf,just-in-time,21.54,1,1,1,3.001,6,0
+rf,just-in-time,21.54,2,1,1,3.771,7,0
+rf,just-in-time,21.54,3,1,1,2.783,7,0
+rf,just-in-time,21.54,4,1,1,5.376,7,0
+rf,task-atomic,21.54,0,1,1,5.712,6,0
+rf,task-atomic,21.54,1,1,1,3.67,6,0
+rf,task-atomic,21.54,2,1,1,3.828,6,0
+rf,task-atomic,21.54,3,1,1,2.849,6,0
+rf,task-atomic,21.54,4,1,1,6.439,8,0
+rf,no checkpoint,31.62,0,0,0,119.036,123,0
+rf,no checkpoint,31.62,1,0,0,119.866,125,0
+rf,no checkpoint,31.62,2,0,0,119.532,129,0
+rf,no checkpoint,31.62,3,0,0,119.92,128,0
+rf,no checkpoint,31.62,4,0,0,118.728,118,0
+rf,periodic k=4,31.62,0,1,1,6.53,6,2
+rf,periodic k=4,31.62,1,1,1,3.841,5,1
+rf,periodic k=4,31.62,2,1,1,6.265,7,2
+rf,periodic k=4,31.62,3,1,1,3.795,6,1
+rf,periodic k=4,31.62,4,1,1,6.611,6,1
+rf,periodic k=16,31.62,0,1,1,5.769,5,0
+rf,periodic k=16,31.62,1,1,1,3.763,5,0
+rf,periodic k=16,31.62,2,1,0,5.13,6,0
+rf,periodic k=16,31.62,3,1,0,2.903,5,1
+rf,periodic k=16,31.62,4,1,0,6.534,6,0
+rf,just-in-time,31.62,0,1,1,5.709,5,0
+rf,just-in-time,31.62,1,1,1,3.05,4,0
+rf,just-in-time,31.62,2,1,1,4.01,5,0
+rf,just-in-time,31.62,3,1,1,2.82,6,0
+rf,just-in-time,31.62,4,1,1,5.439,5,0
+rf,task-atomic,31.62,0,1,1,5.759,5,0
+rf,task-atomic,31.62,1,1,1,3.738,5,0
+rf,task-atomic,31.62,2,1,1,4.063,5,0
+rf,task-atomic,31.62,3,1,1,2.868,5,0
+rf,task-atomic,31.62,4,1,1,6.534,6,0
+rf,no checkpoint,46.42,0,0,0,118.979,90,0
+rf,no checkpoint,46.42,1,0,0,119.653,94,0
+rf,no checkpoint,46.42,2,0,0,119.585,92,0
+rf,no checkpoint,46.42,3,0,0,119.923,88,0
+rf,no checkpoint,46.42,4,0,0,118.774,92,0
+rf,periodic k=4,46.42,0,1,1,6.912,4,0
+rf,periodic k=4,46.42,1,1,1,3.918,4,0
+rf,periodic k=4,46.42,2,1,1,6.314,5,0
+rf,periodic k=4,46.42,3,1,1,3.801,4,1
+rf,periodic k=4,46.42,4,1,1,6.671,5,1
+rf,periodic k=16,46.42,0,1,0,5.803,3,0
+rf,periodic k=16,46.42,1,1,1,3.867,4,0
+rf,periodic k=16,46.42,2,1,0,4.581,4,0
+rf,periodic k=16,46.42,3,1,0,2.944,3,0
+rf,periodic k=16,46.42,4,1,0,6.594,5,0
+rf,just-in-time,46.42,0,1,1,5.76,3,0
+rf,just-in-time,46.42,1,1,1,3.782,4,0
+rf,just-in-time,46.42,2,1,1,4.493,4,0
+rf,just-in-time,46.42,3,1,1,2.891,3,0
+rf,just-in-time,46.42,4,1,1,5.49,4,0
+rf,task-atomic,46.42,0,1,1,5.767,3,0
+rf,task-atomic,46.42,1,1,1,3.816,4,0
+rf,task-atomic,46.42,2,1,1,4.506,4,0
+rf,task-atomic,46.42,3,1,1,2.908,3,0
+rf,task-atomic,46.42,4,1,1,6.569,5,0
+rf,no checkpoint,68.13,0,0,0,119.133,65,0
+rf,no checkpoint,68.13,1,0,0,119.966,66,0
+rf,no checkpoint,68.13,2,0,0,119.628,66,0
+rf,no checkpoint,68.13,3,0,0,120.005,68,0
+rf,no checkpoint,68.13,4,0,0,118.814,66,0
+rf,periodic k=4,68.13,0,1,1,8.955,4,1
+rf,periodic k=4,68.13,1,1,1,3.99,3,0
+rf,periodic k=4,68.13,2,1,0,6.836,4,1
+rf,periodic k=4,68.13,3,1,1,3.892,3,1
+rf,periodic k=4,68.13,4,1,1,6.681,3,1
+rf,periodic k=16,68.13,0,1,1,6.597,3,0
+rf,periodic k=16,68.13,1,1,1,3.913,3,0
+rf,periodic k=16,68.13,2,1,0,6.836,4,0
+rf,periodic k=16,68.13,3,1,1,2.854,2,0
+rf,periodic k=16,68.13,4,1,0,6.675,3,0
+rf,just-in-time,68.13,0,1,1,6.411,3,0
+rf,just-in-time,68.13,1,1,1,3.869,3,0
+rf,just-in-time,68.13,2,1,1,4.581,3,0
+rf,just-in-time,68.13,3,1,1,3.788,3,0
+rf,just-in-time,68.13,4,1,1,6.561,3,0
+rf,task-atomic,68.13,0,1,1,6.572,3,0
+rf,task-atomic,68.13,1,1,1,3.863,3,0
+rf,task-atomic,68.13,2,1,1,4.693,3,0
+rf,task-atomic,68.13,3,1,1,2.828,2,0
+rf,task-atomic,68.13,4,1,1,6.658,3,0
+rf,no checkpoint,100.0,0,1,1,55.673,21,0
+rf,no checkpoint,100.0,1,1,1,4.319,2,0
+rf,no checkpoint,100.0,2,0,0,118.218,47,0
+rf,no checkpoint,100.0,3,0,0,120.008,48,0
+rf,no checkpoint,100.0,4,0,0,117.445,45,0
+rf,periodic k=4,100.0,0,1,1,9.167,3,0
+rf,periodic k=4,100.0,1,1,1,4.074,2,1
+rf,periodic k=4,100.0,2,1,1,7.985,3,0
+rf,periodic k=4,100.0,3,1,1,3.872,2,0
+rf,periodic k=4,100.0,4,1,1,6.836,2,1
+rf,periodic k=16,100.0,0,1,1,6.575,2,0
+rf,periodic k=16,100.0,1,1,1,4.02,2,0
+rf,periodic k=16,100.0,2,1,1,5.251,2,0
+rf,periodic k=16,100.0,3,1,0,3.986,2,0
+rf,periodic k=16,100.0,4,1,0,6.807,2,0
+rf,just-in-time,100.0,0,1,1,6.553,2,0
+rf,just-in-time,100.0,1,1,1,3.989,2,0
+rf,just-in-time,100.0,2,1,1,5.037,2,0
+rf,just-in-time,100.0,3,1,1,3.928,2,0
+rf,just-in-time,100.0,4,1,1,6.748,2,0
+rf,task-atomic,100.0,0,1,1,6.549,2,0
+rf,task-atomic,100.0,1,1,1,3.994,2,0
+rf,task-atomic,100.0,2,1,1,5.239,2,0
+rf,task-atomic,100.0,3,1,1,3.935,2,0
+rf,task-atomic,100.0,4,1,1,6.757,2,0
+rf,no checkpoint,146.78,0,1,1,110.138,33,0
+rf,no checkpoint,146.78,1,1,1,9.733,3,0
+rf,no checkpoint,146.78,2,1,1,8.575,2,0
+rf,no checkpoint,146.78,3,1,1,38.155,11,0
+rf,no checkpoint,146.78,4,1,1,15.83,4,0
+rf,periodic k=4,146.78,0,1,1,9.879,2,0
+rf,periodic k=4,146.78,1,1,1,4.26,2,1
+rf,periodic k=4,146.78,2,1,1,8.177,2,0
+rf,periodic k=4,146.78,3,1,1,5.475,2,1
+rf,periodic k=4,146.78,4,1,1,7.022,2,1
+rf,periodic k=16,146.78,0,1,1,9.869,2,0
+rf,periodic k=16,146.78,1,1,0,4.208,2,0
+rf,periodic k=16,146.78,2,1,1,8.099,2,0
+rf,periodic k=16,146.78,3,1,1,5.398,2,0
+rf,periodic k=16,146.78,4,1,0,6.955,2,0
+rf,just-in-time,146.78,0,1,1,9.526,2,0
+rf,just-in-time,146.78,1,1,1,4.155,2,0
+rf,just-in-time,146.78,2,1,1,8.067,2,0
+rf,just-in-time,146.78,3,1,1,5.377,2,0
+rf,just-in-time,146.78,4,1,1,6.923,2,0
+rf,task-atomic,146.78,0,1,1,9.867,2,0
+rf,task-atomic,146.78,1,1,1,4.157,2,0
+rf,task-atomic,146.78,2,1,1,8.074,2,0
+rf,task-atomic,146.78,3,1,1,5.373,2,0
+rf,task-atomic,146.78,4,1,1,6.919,2,0
+rf,no checkpoint,215.44,0,1,1,8.777,1,0
+rf,no checkpoint,215.44,1,1,1,4.497,1,0
+rf,no checkpoint,215.44,2,1,1,7.194,1,0
+rf,no checkpoint,215.44,3,1,1,4.467,1,0
+rf,no checkpoint,215.44,4,1,1,7.225,1,0
+rf,periodic k=4,215.44,0,1,1,13.286,2,0
+rf,periodic k=4,215.44,1,1,1,4.51,1,0
+rf,periodic k=4,215.44,2,1,1,9.672,2,0
+rf,periodic k=4,215.44,3,1,1,11.351,2,0
+rf,periodic k=4,215.44,4,1,1,7.237,1,0
+rf,periodic k=16,215.44,0,1,1,8.78,1,0
+rf,periodic k=16,215.44,1,1,1,4.5,1,0
+rf,periodic k=16,215.44,2,1,1,7.197,1,0
+rf,periodic k=16,215.44,3,1,1,4.47,1,0
+rf,periodic k=16,215.44,4,1,1,7.228,1,0
+rf,just-in-time,215.44,0,1,1,8.777,1,0
+rf,just-in-time,215.44,1,1,1,4.497,1,0
+rf,just-in-time,215.44,2,1,1,7.194,1,0
+rf,just-in-time,215.44,3,1,1,4.467,1,0
+rf,just-in-time,215.44,4,1,1,7.225,1,0
+rf,task-atomic,215.44,0,1,1,8.777,1,0
+rf,task-atomic,215.44,1,1,1,4.498,1,0
+rf,task-atomic,215.44,2,1,1,7.194,1,0
+rf,task-atomic,215.44,3,1,1,4.468,1,0
+rf,task-atomic,215.44,4,1,1,7.225,1,0
+rf,no checkpoint,316.23,0,1,1,13.408,1,0
+rf,no checkpoint,316.23,1,1,1,6.74,1,0
+rf,no checkpoint,316.23,2,1,1,9.044,1,0
+rf,no checkpoint,316.23,3,1,1,8.337,1,0
+rf,no checkpoint,316.23,4,1,1,9.878,1,0
+rf,periodic k=4,316.23,0,1,1,13.42,1,0
+rf,periodic k=4,316.23,1,1,1,6.753,1,0
+rf,periodic k=4,316.23,2,1,1,9.056,1,0
+rf,periodic k=4,316.23,3,1,1,8.35,1,0
+rf,periodic k=4,316.23,4,1,1,9.89,1,0
+rf,periodic k=16,316.23,0,1,1,13.411,1,0
+rf,periodic k=16,316.23,1,1,1,6.743,1,0
+rf,periodic k=16,316.23,2,1,1,9.047,1,0
+rf,periodic k=16,316.23,3,1,1,8.34,1,0
+rf,periodic k=16,316.23,4,1,1,9.881,1,0
+rf,just-in-time,316.23,0,1,1,13.408,1,0
+rf,just-in-time,316.23,1,1,1,6.74,1,0
+rf,just-in-time,316.23,2,1,1,9.044,1,0
+rf,just-in-time,316.23,3,1,1,8.337,1,0
+rf,just-in-time,316.23,4,1,1,9.878,1,0
+rf,task-atomic,316.23,0,1,1,13.408,1,0
+rf,task-atomic,316.23,1,1,1,6.741,1,0
+rf,task-atomic,316.23,2,1,1,9.044,1,0
+rf,task-atomic,316.23,3,1,1,8.338,1,0
+rf,task-atomic,316.23,4,1,1,9.878,1,0
+rf,no checkpoint,464.16,0,1,1,16.162,1,0
+rf,no checkpoint,464.16,1,1,1,12.439,1,0
+rf,no checkpoint,464.16,2,1,1,14.094,1,0
+rf,no checkpoint,464.16,3,1,1,15.498,1,0
+rf,no checkpoint,464.16,4,1,1,15.829,1,0
+rf,periodic k=4,464.16,0,1,1,16.174,1,0
+rf,periodic k=4,464.16,1,1,1,12.451,1,0
+rf,periodic k=4,464.16,2,1,1,14.107,1,0
+rf,periodic k=4,464.16,3,1,1,15.51,1,0
+rf,periodic k=4,464.16,4,1,1,15.841,1,0
+rf,periodic k=16,464.16,0,1,1,16.165,1,0
+rf,periodic k=16,464.16,1,1,1,12.442,1,0
+rf,periodic k=16,464.16,2,1,1,14.097,1,0
+rf,periodic k=16,464.16,3,1,1,15.501,1,0
+rf,periodic k=16,464.16,4,1,1,15.832,1,0
+rf,just-in-time,464.16,0,1,1,16.162,1,0
+rf,just-in-time,464.16,1,1,1,12.439,1,0
+rf,just-in-time,464.16,2,1,1,14.094,1,0
+rf,just-in-time,464.16,3,1,1,15.498,1,0
+rf,just-in-time,464.16,4,1,1,15.829,1,0
+rf,task-atomic,464.16,0,1,1,16.162,1,0
+rf,task-atomic,464.16,1,1,1,12.439,1,0
+rf,task-atomic,464.16,2,1,1,14.095,1,0
+rf,task-atomic,464.16,3,1,1,15.498,1,0
+rf,task-atomic,464.16,4,1,1,15.829,1,0
+rf,no checkpoint,681.29,0,1,1,23.716,1,0
+rf,no checkpoint,681.29,1,1,1,22.068,1,0
+rf,no checkpoint,681.29,2,1,1,20.847,1,0
+rf,no checkpoint,681.29,3,1,1,21.556,1,0
+rf,no checkpoint,681.29,4,1,1,21.062,1,0
+rf,periodic k=4,681.29,0,1,1,23.728,1,0
+rf,periodic k=4,681.29,1,1,1,22.08,1,0
+rf,periodic k=4,681.29,2,1,1,20.859,1,0
+rf,periodic k=4,681.29,3,1,1,21.569,1,0
+rf,periodic k=4,681.29,4,1,1,21.074,1,0
+rf,periodic k=16,681.29,0,1,1,23.719,1,0
+rf,periodic k=16,681.29,1,1,1,22.071,1,0
+rf,periodic k=16,681.29,2,1,1,20.85,1,0
+rf,periodic k=16,681.29,3,1,1,21.559,1,0
+rf,periodic k=16,681.29,4,1,1,21.065,1,0
+rf,just-in-time,681.29,0,1,1,23.716,1,0
+rf,just-in-time,681.29,1,1,1,22.068,1,0
+rf,just-in-time,681.29,2,1,1,20.847,1,0
+rf,just-in-time,681.29,3,1,1,21.556,1,0
+rf,just-in-time,681.29,4,1,1,21.062,1,0
+rf,task-atomic,681.29,0,1,1,23.716,1,0
+rf,task-atomic,681.29,1,1,1,22.068,1,0
+rf,task-atomic,681.29,2,1,1,20.847,1,0
+rf,task-atomic,681.29,3,1,1,21.557,1,0
+rf,task-atomic,681.29,4,1,1,21.063,1,0
+rf,no checkpoint,1000.0,0,1,1,35.287,1,0
+rf,no checkpoint,1000.0,1,1,1,34.303,1,0
+rf,no checkpoint,1000.0,2,1,1,33.344,1,0
+rf,no checkpoint,1000.0,3,1,1,28.69,1,0
+rf,no checkpoint,1000.0,4,1,1,33.005,1,0
+rf,periodic k=4,1000.0,0,1,1,35.3,1,0
+rf,periodic k=4,1000.0,1,1,1,34.315,1,0
+rf,periodic k=4,1000.0,2,1,1,33.356,1,0
+rf,periodic k=4,1000.0,3,1,1,28.702,1,0
+rf,periodic k=4,1000.0,4,1,1,33.017,1,0
+rf,periodic k=16,1000.0,0,1,1,35.29,1,0
+rf,periodic k=16,1000.0,1,1,1,34.306,1,0
+rf,periodic k=16,1000.0,2,1,1,33.347,1,0
+rf,periodic k=16,1000.0,3,1,1,28.693,1,0
+rf,periodic k=16,1000.0,4,1,1,33.008,1,0
+rf,just-in-time,1000.0,0,1,1,35.287,1,0
+rf,just-in-time,1000.0,1,1,1,34.303,1,0
+rf,just-in-time,1000.0,2,1,1,33.344,1,0
+rf,just-in-time,1000.0,3,1,1,28.69,1,0
+rf,just-in-time,1000.0,4,1,1,33.005,1,0
+rf,task-atomic,1000.0,0,1,1,35.288,1,0
+rf,task-atomic,1000.0,1,1,1,34.303,1,0
+rf,task-atomic,1000.0,2,1,1,33.344,1,0
+rf,task-atomic,1000.0,3,1,1,28.69,1,0
+rf,task-atomic,1000.0,4,1,1,33.006,1,0

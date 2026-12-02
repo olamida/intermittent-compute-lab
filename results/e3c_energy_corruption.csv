@@ -1,0 +1,31 @@
+policy,C_uF,runs,completed,completed_but_wrong
+periodic k=4,10.0,20,20,10
+periodic k=4,15.0,20,20,0
+periodic k=4,22.0,20,20,0
+periodic k=4,33.0,20,20,0
+periodic k=4,47.0,20,20,8
+periodic k=4,68.0,20,20,0
+periodic k=16,10.0,20,0,0
+periodic k=16,15.0,20,20,0
+periodic k=16,22.0,20,20,20
+periodic k=16,33.0,20,20,20
+periodic k=16,47.0,20,20,20
+periodic k=16,68.0,20,20,6
+no checkpoint,10.0,20,0,0
+no checkpoint,15.0,20,0,0
+no checkpoint,22.0,20,0,0
+no checkpoint,33.0,20,0,0
+no checkpoint,47.0,20,0,0
+no checkpoint,68.0,20,0,0
+task-atomic,10.0,20,20,0
+task-atomic,15.0,20,20,0
+task-atomic,22.0,20,20,0
+task-atomic,33.0,20,20,0
+task-atomic,47.0,20,20,0
+task-atomic,68.0,20,20,0
+just-in-time,10.0,20,20,0
+just-in-time,15.0,20,20,0
+just-in-time,22.0,20,20,0
+just-in-time,33.0,20,20,0
+just-in-time,47.0,20,20,0
+just-in-time,68.0,20,20,0

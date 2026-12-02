@@ -1,0 +1,3 @@
+policy,double_fault_cases,wrong_result
+periodic k=1,1312,0
+task-atomic,656,0

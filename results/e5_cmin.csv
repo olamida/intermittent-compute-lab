@@ -1,0 +1,7 @@
+policy,predicted_Cmin_uF,empirical_Cmin_uF
+no checkpoint,208.86,206.2
+periodic k=1,6.11,6.15
+periodic k=4,9.59,9.47
+periodic k=16,18.3,14.56
+just-in-time,6.81,7.03
+task-atomic,8.75,8.86

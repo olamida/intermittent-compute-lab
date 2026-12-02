@@ -1,0 +1,12 @@
+policy,actions,single_fault_points,wrong_result,wrong_fraction
+no checkpoint,246,246,0,0.0
+periodic k=1,491,491,0,0.0
+periodic k=2,368,368,0,0.0
+periodic k=3,327,327,8,0.0245
+periodic k=4,307,307,12,0.0391
+periodic k=6,286,286,32,0.1119
+periodic k=8,276,276,54,0.1957
+periodic k=12,266,266,81,0.3045
+periodic k=16,261,261,92,0.3525
+periodic k=24,256,256,103,0.4023
+task-atomic,246,246,0,0.0
